@@ -2,7 +2,8 @@ model,accuracy,precision,recall,f1,roc_auc
 Rule: dep_delay >= 15,0.883,0.788,0.714,0.749,0.88
 Majority class,0.755,0.0,0.0,0.0,0.5
 Decision Tree,0.833,0.65,0.69,0.669,0.785
-KNN,0.831,0.833,0.388,0.529,0.759
 SVM,0.892,0.942,0.596,0.73,0.893
 Random Forest,0.896,0.894,0.653,0.755,0.898
+Decision Tree (tuned),0.883,0.778,0.731,0.754,0.876
+SVM (tuned),0.877,0.77,0.71,0.739,0.895
 Random Forest (tuned),0.889,0.794,0.739,0.765,0.904
